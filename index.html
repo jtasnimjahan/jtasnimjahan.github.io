@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Jabin Tasnim Jahan, MBBS, MPH: physician-epidemiologist and PhD student in Epidemiology at the University at Albany.">
+<meta name="description" content="Jabin Tasnim Jahan, MBBS, MPH: physician-epidemiologist and doctoral student in Epidemiology at the University at Albany.">
 <title>Jabin Tasnim Jahan Research</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -52,45 +52,21 @@ header.hero{padding-block:56px 36px;display:grid;grid-template-columns:minmax(0,
 .hero .lede{font-size:clamp(19px,2.4vw,22px);max-width:40ch;margin:0}
 .hero .lede em{color:var(--accent);font-style:italic}
 
-/* life course */
-.course{margin-block:8px 8px;padding:24px 0 8px}
-.course .label{margin-bottom:18px}
-.stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative}
-.stages::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:linear-gradient(90deg,var(--accent),var(--green))}
-.stage{position:relative;padding:28px 14px 0 0;min-width:0}
-.stage::before{content:"";position:absolute;top:2px;left:0;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
-.stage:nth-child(3)::before,.stage:nth-child(4)::before{border-color:var(--green)}
-.stage h3{font-size:15px;font-weight:700;margin-bottom:8px}
-.stage ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.stage li a{font-family:var(--display);font-size:13.5px;line-height:1.35;text-decoration:none;color:var(--fg);display:block;padding:6px 8px;border-radius:6px;background:var(--surface);border:1px solid var(--line)}
-.stage li a:hover{border-color:var(--accent);color:var(--accent)}
-@media (max-width:640px){
-  .stages{grid-template-columns:1fr;gap:18px}
-  .stages::before{top:0;bottom:0;left:7px;right:auto;width:2px;height:auto;background:linear-gradient(180deg,var(--accent),var(--green))}
-  .stage{padding:0 0 0 30px}
-}
-
 section{padding-block:48px;border-top:1px solid var(--line)}
 section > .label{display:block;margin-bottom:10px}
 section > h2{font-size:clamp(24px,3.4vw,30px);font-weight:700;margin-bottom:22px}
 .prose p{max-width:66ch;margin:0 0 14px}
 
-/* projects */
-.projects{display:grid;gap:22px}
-article.study{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:24px;display:grid;gap:14px;min-width:0;scroll-margin-top:20px}
-.study-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:flex-start}
-.study h3{font-size:20px;font-weight:700;flex:1 1 360px;min-width:0}
-.pill{font-family:var(--display);font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
-.pill.review{background:var(--accent-soft);color:var(--accent)}
-.pill.prep{background:var(--amber-soft);color:var(--amber)}
-.pill.ongoing{background:var(--green-soft);color:var(--green)}
-.study p{margin:0;max-width:68ch}
-dl.meta{display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px 16px;margin:0;font-size:15px}
-dl.meta dt{font-family:var(--display);font-size:12px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);padding-top:3px}
-dl.meta dd{margin:0;min-width:0}
-.tags{display:flex;flex-wrap:wrap;gap:6px}
-.tag{font-family:var(--mono);font-size:12.5px;padding:2px 8px;border:1px solid var(--line);border-radius:4px;color:var(--fg)}
-@media (max-width:520px){dl.meta{grid-template-columns:1fr;gap:2px}dl.meta dd{margin-bottom:8px}}
+/* story */
+.overview p{margin:0 0 16px;max-width:66ch;font-size:19px}
+.story{display:grid;gap:44px;border-left:2px solid var(--line);padding-left:32px;margin-left:8px;margin-top:30px}
+.chapter{position:relative;scroll-margin-top:24px;min-width:0}
+.chapter::before{content:"";position:absolute;left:-42px;top:2px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.chapter .label{color:var(--accent)}
+.chapter h3{font-size:clamp(21px,2.8vw,25px);font-weight:700;margin:6px 0 14px}
+.chapter p{margin:0 0 14px;max-width:62ch;font-size:18px}
+.chapter p.foot{font-family:var(--display);font-size:14px;color:var(--muted);margin:0}
+@media (max-width:520px){.story{padding-left:22px}.chapter::before{left:-32px}}
 
 /* practice + presentations */
 .rows{display:grid;gap:0}
@@ -105,17 +81,7 @@ dl.meta dd{margin:0;min-width:0}
 .poster h3{font-size:19px}
 .poster .when{font-family:var(--mono);font-size:13px;color:var(--accent)}
 
-.toolkit{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
-.toolkit h3{font-size:14px;font-weight:700;margin-bottom:10px}
-
 .sub{font-family:var(--display);font-size:13px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
-.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;margin-top:26px}
-.theme{border-top:3px solid var(--accent);padding-top:14px;min-width:0}
-.theme:nth-child(2){border-color:var(--green)}
-.theme:nth-child(3){border-color:var(--amber)}
-.theme h3{font-size:17px;font-weight:700;margin-bottom:8px}
-.theme p{margin:0 0 10px;font-size:15.5px}
-.theme .rel{font-family:var(--display);font-size:13px;color:var(--muted);margin:0}
 .cite{margin:0;max-width:70ch}
 /* contact */
 .contact{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
@@ -124,274 +90,214 @@ button.copy{font-family:var(--display);font-size:14px;font-weight:600;padding:8p
 button.copy:hover{opacity:.9}
 .links{display:flex;flex-wrap:wrap;gap:18px;margin-top:18px;font-family:var(--display);font-size:15px}
 footer{padding-block:28px 40px;border-top:1px solid var(--line);font-family:var(--display);font-size:13px;color:var(--muted)}
+
+/* one type scale for the whole page */
+:root{--t-name:clamp(36px,5.6vw,50px);--t-h2:clamp(25px,3.4vw,30px);--t-h3:21px;--t-body:18px;--t-small:15px;--t-label:12.5px}
+.label,.sub,.reach dt{font-size:var(--t-label)}
+.hero h1{font-size:var(--t-name)}
+.hero h1 small{font-size:20px;margin-top:8px}
+section > h2{font-size:var(--t-h2)}
+.chapter h3,.poster h3,.row h3{font-size:var(--t-h3);line-height:1.3}
+.chapter p,.overview p,.prose p,.row p,.row p.cite,.poster p,#contact p,#contact address{font-size:var(--t-body);line-height:1.6}
+.chapter p.foot,.links,.row .when,.poster .when,nav ul a,.email,button.copy{font-size:var(--t-small)}
+.headshot{width:220px;height:220px}
+.affil p{margin:0;font-size:var(--t-body);line-height:1.55}
+.affil .role{font-family:var(--display);font-weight:600;color:var(--accent);margin-top:10px}
+.reach{display:flex;flex-wrap:wrap;gap:14px 44px;margin:4px 0 0;padding-top:18px;border-top:1px solid var(--line)}
+.reach dt{font-family:var(--display);font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.reach dd{margin:2px 0 0;font-size:var(--t-body)}
+@media (max-width:640px){.headshot{width:150px;height:150px}}
+.facts{margin:4px 0 16px;padding:16px 18px;max-width:62ch;background:var(--surface);border:1px solid var(--line);border-radius:8px;display:grid;gap:10px}
+.facts div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px}
+.facts dt{font-family:var(--display);font-size:var(--t-label);font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:2px}
+.facts dd{margin:0;font-size:var(--t-small);line-height:1.5}
+.chart{margin:6px 0 20px;max-width:62ch;font-family:var(--display)}
+.chart figcaption b{display:block;font-size:17px;line-height:1.35}
+.chart figcaption span{display:block;font-size:var(--t-small);color:var(--muted);margin:4px 0 14px;line-height:1.45}
+.bars{display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;align-items:center;font-size:var(--t-small)}
+.bar .cat{color:var(--muted)}
+.bar .track{display:flex;align-items:center;gap:8px;border-left:1px solid var(--muted)}
+.bar .fill{height:20px;background:var(--muted);opacity:.45;border-radius:0 4px 4px 0}
+.bar .val{font-variant-numeric:tabular-nums}
+.bar.hi .fill{background:var(--accent);opacity:1}
+.bar.hi .cat,.bar.hi .val{color:var(--fg);font-weight:700}
+.chapter .chart p.note{font-size:13.5px;line-height:1.5;color:var(--muted);margin:14px 0 0}
+@media (max-width:520px){.facts div{grid-template-columns:1fr;gap:2px}}
+.asks{list-style:none;margin:6px 0 24px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.asks li{border-top:3px solid var(--accent);padding-top:12px}
+.asks b{display:block;font-family:var(--display);font-size:17px;line-height:1.3;margin-bottom:6px}
+.asks span{font-size:16px;line-height:1.5;color:var(--muted);display:block}
+@media (max-width:640px){.asks{grid-template-columns:1fr;gap:16px}}
+.cv{margin:18px 0 0;font-family:var(--display);font-size:17px;font-weight:600}
 </style>
 </head>
 <body style="margin:0">
-<div class="wrap">
+<div class="wrap" id="top">
   <nav aria-label="Main">
     <a class="mark" href="#top">Jabin Tasnim Jahan</a>
     <ul>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#presentations">Publications</a></li>
-      <li><a href="#practice">Experience</a></li>
+      <li><a href="#bio">Biography</a></li>
       <li><a href="#education">Education</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#papers">Publications</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
 
-  <header class="hero" id="top">
+  <header class="hero">
     <div class="hero-text">
-    <span class="label">Physician-Epidemiologist · PhD Student, University at Albany</span>
-    <h1>Jabin Tasnim Jahan<small>MBBS, MPH</small></h1>
-    <p class="lede">I study how health is shaped <em>before birth and across the life course</em>, and who gets missed when we measure it.</p>
+      <h1>Jabin Tasnim Jahan<small>MBBS, MPH</small></h1>
+      <div class="affil">
+        <p>Department of Epidemiology and Biostatistics</p>
+        <p>College of Integrated Health Sciences</p>
+        <p>University at Albany, State University of New York</p>
+        <p class="role">Doctoral Student and Teaching Assistant</p>
+      </div>
+      <dl class="reach">
+        <div><dt>Email</dt><dd><a href="mailto:jtasnimjahan@albany.edu">jtasnimjahan@albany.edu</a></dd></div>
+        <div><dt>Office</dt><dd>Pine Bush 240E</dd></div>
+      </dl>
     </div>
-    <img class="headshot" src="headshot.jpg" alt="Jabin Tasnim Jahan" width="190" height="190">
+    <img class="headshot" src="headshot.jpg" alt="Jabin Tasnim Jahan" width="220" height="220">
   </header>
 
-  <div class="course" aria-label="Projects across the life course">
-    <div class="label">My work across the life course</div>
-    <div class="stages">
-      <div class="stage">
-        <h3>Before pregnancy</h3>
-        <ul><li><a href="#bmi">Hidden overweight among Asian American mothers</a></li></ul>
-      </div>
-      <div class="stage">
-        <h3>Pregnancy and birth</h3>
-        <ul>
-          <li><a href="#bmi">Adverse birth outcomes, 2016–2023</a></li>
-        </ul>
-      </div>
-      <div class="stage">
-        <h3>Childhood</h3>
-        <ul><li><a href="#cyshcn">Systems of care for children with special health care needs</a></li></ul>
-      </div>
-      <div class="stage">
-        <h3>Adulthood</h3>
-        <ul>
-          <li><a href="#ckm">Alcohol and cardiovascular-kidney-metabolic health</a></li>
-          <li><a href="#mwccs">Obesity and cardiovascular risk in adults with and without HIV</a></li>
-          <li><a href="#ipv">Intimate partner violence and comorbidities</a></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-
-  <section id="research" class="prose">
-    <span class="label">About my research</span>
-    <h2>Maternal health, chronic disease, and how we measure risk</h2>
-    <p>I am a PhD student in Epidemiology in the Department of Epidemiology and Biostatistics at the University at Albany, State University of New York. My research sits at the intersection of maternal and perinatal epidemiology, chronic disease epidemiology, and population health measurement.</p>
-    <p>I trained in clinical medicine in Bangladesh, where my internship in obstetrics and gynecology put me in the room for antenatal visits, deliveries, and postpartum care. I now bring that clinical perspective to population-based research on birth outcomes, obesity, and cardiometabolic health, with a particular interest in how exposure definitions and risk classifications shape what we learn about health disparities.</p>
-    <div class="themes">
-      <div class="theme"><h3>Maternal and perinatal epidemiology</h3><p>Prepregnancy risk factors, maternal health, and adverse birth outcomes.</p><p class="rel">Hidden overweight among Asian mothers</p></div>
-      <div class="theme"><h3>Chronic disease and cardiometabolic epidemiology</h3><p>Obesity, metabolic health, and cardiovascular risk across populations.</p><p class="rel">Alcohol and CKM health; obesity and CVD risk in MWCCS</p></div>
-      <div class="theme"><h3>Measurement and health equity</h3><p>How exposure definitions, reference groups, and surveillance indicators affect who is identified as at risk.</p><p class="rel">BMI reclassification; reference groups; CYSHCN systems of care</p></div>
-    </div>
+  <section id="bio" class="overview">
+    <h2>Biography</h2>
+    <p>I am a physician-epidemiologist and a doctoral student in Epidemiology at the University at Albany. I earned my medical degree (MBBS) and completed my clinical training in Bangladesh, where I am a registered physician.</p>
+    <p>My interest in epidemiology began during the COVID-19 pandemic in Bangladesh. Many infections never entered the official counts, especially among people with mild symptoms or limited access to health care. I saw that caring for patients is vital, but it does not show us who is missing from the data.</p>
+    <p>During my clinical rotation in obstetrics and gynecology, I cared for women throughout pregnancy, childbirth, and the postpartum period. I saw their struggles up close. I also saw how gaps in a public health system can add to women's suffering and make good care harder to give.</p>
+    <p>I then came to the University at Albany, where I completed my MPH in Epidemiology with a Graduate Certificate in Maternal and Child Health and began leading my own research. Across my studies, I ask a question that goes back to the pandemic: how do our cut-offs, definitions, and diagnoses decide who is counted, and who is missed?</p>
   </section>
 
-  <section id="projects">
-    <span class="label">Current projects</span>
-    <h2>Studies in progress</h2>
-    <div class="projects">
-
-      <article class="study" id="bmi">
-        <div class="study-head">
-          <h3>Hidden overweight and adverse birth outcomes among Asian mothers in the United States, 2016–2023</h3>
-          <span class="pill review">Under review</span>
-        </div>
-        <p>Standard BMI cutoffs were developed largely in non-Asian populations. This population-based reclassification study asks whether applying Asian-specific cutoffs identifies mothers whose overweight is missed by the standard definition, and whether that hidden group faces higher risk of adverse birth outcomes.</p>
-        <dl class="meta">
-          <dt>Data</dt><dd>U.S. natality records (NVSS), 2016–2023</dd>
-          <dt>Methods</dt><dd><div class="tags"><span class="tag">Modified Poisson</span><span class="tag">Effect modification</span><span class="tag">Multiple imputation</span><span class="tag">E-values</span><span class="tag">DAG</span></div></dd>
-          <dt>My role</dt><dd>First author; study design, analysis, and writing</dd>
-          <dt>Venue</dt><dd><i>Paediatric and Perinatal Epidemiology</i> (submitted)</dd>
-        </dl>
-      </article>
-
-      <article class="study" id="cyshcn">
-        <div class="study-head">
-          <h3>Systems of care for children and youth with special health care needs in New York State, 2016–2024</h3>
-          <span class="pill prep">In preparation</span>
-        </div>
-        <p>A repeated cross-sectional analysis of how many New York children with special health care needs receive care within a well-functioning system, how that compares with national estimates, and which subgroups are furthest behind. The work is designed to inform Title V planning for 2025–2030.</p>
-        <dl class="meta">
-          <dt>Data</dt><dd>National Survey of Children's Health; HRSA Title V Information System</dd>
-          <dt>Methods</dt><dd><div class="tags"><span class="tag">Trend analysis</span><span class="tag">State vs. national benchmarking</span><span class="tag">Subgroup disparities</span></div></dd>
-          <dt>My role</dt><dd>Sole author</dd>
-        </dl>
-      </article>
-
-      <article class="study" id="ckm">
-        <div class="study-head">
-          <h3>Who counts as a non-drinker? Reference groups and the alcohol and cardiovascular-kidney-metabolic gradient</h3>
-          <span class="pill prep">In preparation</span>
-        </div>
-        <p>Studies of alcohol and health often compare drinkers with a "non-drinker" group that mixes lifelong abstainers and former drinkers. This collaborative study examines how the choice of reference group changes estimated associations with cardiovascular, kidney, and metabolic health.</p>
-        <dl class="meta">
-          <dt>Data</dt><dd>NHANES, 2011–March 2020</dd>
-          <dt>Methods</dt><dd><div class="tags"><span class="tag">Multi-category exposure</span><span class="tag">Reproducibility checks</span></div></dd>
-          <dt>My role</dt><dd>Co-author; sole analyst for the former-drinker arm (Arm 3)</dd>
-        </dl>
-      </article>
-
-      <article class="study" id="mwccs">
-        <div class="study-head">
-          <h3>Obesity and cardiovascular disease risk in adults living with and without HIV</h3>
-          <span class="pill ongoing">In progress</span>
-        </div>
-        <p>An analysis within the MACS/WIHS Combined Cohort Study (MWCCS), a multisite NIH-funded cohort of adults living with and without HIV, examining how obesity relates to cardiovascular disease risk.</p>
-        <dl class="meta">
-          <dt>Data</dt><dd>MACS/WIHS Combined Cohort Study (MWCCS)</dd>
-          <dt>Methods</dt><dd><div class="tags"><span class="tag">Cohort data analysis</span><span class="tag">CVD risk estimation</span></div></dd>
-          <dt>My role</dt><dd>Data analysis and manuscript writing, with Mark H. Kuniholm, PhD</dd>
-        </dl>
-      </article>
-
-      <article class="study" id="ipv">
-        <div class="study-head">
-          <h3>Comorbidities diagnosed with intimate partner violence in healthcare settings</h3>
-          <span class="pill ongoing">In progress</span>
-        </div>
-        <p>A systematic review of conditions diagnosed alongside intimate partner violence, drawing only on medical record and claims data from clinical settings.</p>
-        <dl class="meta">
-          <dt>My role</dt><dd>Research assistant; screening and data extraction (paid appointment with the Research Foundation for SUNY in August 2026, continuing as a volunteer)</dd>
-        </dl>
-      </article>
-
-    </div>
-  </section>
-
-  <section id="practice">
-    <span class="label">Experience</span>
-    <h2>Research, practice, and teaching</h2>
+  <section id="education">
+    <h2>Education</h2>
     <div class="rows">
       <div class="row">
-        <div class="when">2026–present</div>
-        <div><h3>Teaching Assistant, EPI 514</h3><p>Introduction to Health Data Security, Management and Statistical Computing using SAS, an advanced graduate-level course, University at Albany.</p></div>
+        <div class="when">Expected 2030</div>
+        <div><h3>PhD in Epidemiology</h3><p>University at Albany, State University of New York</p></div>
       </div>
       <div class="row">
-        <div class="when">Aug 2026–present</div>
-        <div><h3>Research Assistant, Intimate Partner Violence Research</h3><p>Research Project Assistant with The Research Foundation for SUNY in August 2026; continuing on the project as a volunteer. Screening and data extraction for a systematic review of comorbidities diagnosed with intimate partner violence.</p></div>
+        <div class="when">2026</div>
+        <div><h3>MPH in Epidemiology</h3><p>University at Albany, State University of New York<br>Graduate Certificate in Maternal and Child Health</p></div>
       </div>
       <div class="row">
-        <div class="when">Mar–Aug 2026</div>
-        <div><h3>Graduate Research Assistant, UAlbany Maternal and Child Health Program</h3><p>Drafted the findings for the 2026 New York State Title V MCH Services Block Grant Application, submitted by NYSDOH to the federal government. Designed an evaluation plan for MCH Navigator competency self-assessments, built outreach for an environmental scan of HRSA MCHB Centers of Excellence and Catalyst Programs, and developed a logic model for the NYS Title V CYSHCN program.</p></div>
+        <div class="when">2023</div>
+        <div><h3>MBBS (Bachelor of Medicine, Bachelor of Surgery)</h3><p>Holy Family Red Crescent Medical College, University of Dhaka, Bangladesh</p></div>
       </div>
-      <div class="row">
-        <div class="when">Fall 2025</div>
-        <div><h3>NYSDOH, Bureau of Perinatal, Reproductive and Sexual Health</h3><p>Compared maternal health surveillance across four states and recommended ways to improve public access to reproductive health data.</p></div>
-      </div>
-      <div class="row">
-        <div class="when">Summer 2025</div>
-        <div><h3>NYSDOH, AIDS Institute</h3><p>Analyzed statewide survey data on HIV testing, PrEP uptake, and care engagement among sex workers to inform New York's Ending the Epidemic strategy.</p></div>
-      </div>
+    </div>
+    <p class="cv"><a href="Jabin-Tasnim-Jahan-CV.pdf" target="_blank" rel="noopener">Curriculum Vitae (PDF)</a></p>
+  </section>
+
+  <section id="research">
+    <h2>Independent Research</h2>
+    <div class="story">
+      <article class="chapter" id="bmi">
+        <span class="label">Pregnancy</span>
+        <h3>BMI cut-offs and pregnancy risk in Asian mothers</h3>
+        <p>As a physician, I knew that Asian people tend to have more body fat at the same BMI and can develop diabetes at a lower BMI. Yet the standard cut-off for overweight in the United States is still 25, and 25 was also commonly used in Bangladesh, where I trained. I wanted to know what this means for pregnant women, and that question became my first independent study.</p>
+        <p>About 3 in 10 Asian mothers in the standard "normal" range had a BMI of 23 or higher. They had higher risks of hypertensive disorders of pregnancy and cesarean delivery than mothers with a BMI of 18.5 to 22.9.</p>
+        <figure class="chart">
+          <figcaption><b>Risk of hypertensive disorders of pregnancy rises steadily with BMI</b><span>Asian mothers, US singleton births, 2016–2023. Adjusted risk per 100 births, by prepregnancy BMI (kg/m²).</span></figcaption>
+          <div class="bars">
+            <div class="bar" title="BMI Below 18.5: 2.3 per 100 births (95% CI 2.2 to 2.4)"><span class="cat">Below 18.5</span><span class="track"><span class="fill" style="width:23%"></span><span class="val">2.3</span></span></div>
+            <div class="bar" title="BMI 18.5 to 22.9: 3.2 per 100 births (95% CI 3.1 to 3.2)"><span class="cat">18.5 to 22.9</span><span class="track"><span class="fill" style="width:32%"></span><span class="val">3.2</span></span></div>
+            <div class="bar hi" title="BMI 23.0 to 24.9: 4.5 per 100 births (95% CI 4.5 to 4.6)"><span class="cat">23.0 to 24.9</span><span class="track"><span class="fill" style="width:45%"></span><span class="val">4.5</span></span></div>
+            <div class="bar" title="BMI 25.0 to 27.4: 5.8 per 100 births (95% CI 5.7 to 5.9)"><span class="cat">25.0 to 27.4</span><span class="track"><span class="fill" style="width:58%"></span><span class="val">5.8</span></span></div>
+            <div class="bar" title="BMI 27.5 or higher: 8.8 per 100 births (95% CI 8.7 to 8.9)"><span class="cat">27.5 or higher</span><span class="track"><span class="fill" style="width:88%"></span><span class="val">8.8</span></span></div>
+          </div>
+          <p class="note">Highlighted: called "normal" by the standard cut-off of 25, but at or above the Asian action point of 23. Source: <a href="https://doi.org/10.64898/2026.11.04.26367328" target="_blank" rel="noopener">medRxiv preprint</a>, Table 3 (not yet peer reviewed).</p>
+        </figure>
+        <p>But risk rose steadily, with no sudden change at 23. That raised a harder question. US guidelines already use 23 to select Asian American patients for early diabetes testing, so how well does this cut-off identify the mothers at higher risk? My current study tests that across several pregnancy and birth outcomes.</p>
+        <dl class="facts">
+          <div><dt>Data</dt><dd>US birth records, 2016–2023: about 28 million births, including 1.76 million to Asian mothers</dd></div>
+          <div><dt>Outcomes</dt><dd>Gestational diabetes, hypertensive disorders, cesarean delivery, preterm birth, and birth size</dd></div>
+          <div><dt>Methods</dt><dd>Absolute risk, risk-matched BMI, sensitivity and specificity, validation in later years</dd></div>
+        </dl>
+        <p class="foot">Manuscript submitted. Earlier analysis: <a href="https://doi.org/10.64898/2026.11.04.26367328" target="_blank" rel="noopener">medRxiv preprint</a> and <a href="https://doi.org/10.5281/zenodo.23990847" target="_blank" rel="noopener">code</a>.</p>
+      </article>
+      <article class="chapter" id="cyshcn">
+        <span class="label">Childhood</span>
+        <h3>Flourishing among children with special health care needs</h3>
+        <p>This idea grew in the Maternal and Child Health Program, while I was drafting the Findings section of New York State's Title V Needs Assessment Update using data from HRSA and the National Survey of Children's Health. I noticed a decline in flourishing among children and youth with special health care needs, and I wanted to understand what was behind it.</p>
+        <p>I started with published estimates for New York. They could show the decline, but not how much of it came from changes in which children were being identified. The definition used for Title V had also been broadened in 2024. So I moved to the survey's national data, 2016 to 2025, to study the trend directly.</p>
+        <dl class="facts">
+          <div><dt>Data</dt><dd>National Survey of Children's Health, 2016–2025</dd></div>
+          <div><dt>Compared</dt><dd>Children ages 6 to 17 in 2018–2019 and 2024–2025</dd></div>
+          <div><dt>Methods</dt><dd>Survey-weighted trends, standardization to a constant mix of children, and three definitions of special health care needs</dd></div>
+        </dl>
+        <p class="foot">Sole-author manuscript in preparation.</p>
+      </article>
+      <article class="chapter" id="gdm">
+        <span class="label">After pregnancy</span>
+        <h3>Recognition of diabetes risk after gestational diabetes</h3>
+        <p>Women who have had gestational diabetes have a much higher risk of type 2 diabetes, and guidelines recommend testing them every 1 to 3 years for life. In practice, many are not tested. In one recent national study, only <a href="https://doi.org/10.1111/dme.70327" target="_blank" rel="noopener">about 56%</a> of those who attended a postpartum visit reported diabetes screening.</p>
+        <p>Earlier national studies looked only at women with a history of gestational diabetes, so they could not show whether that history helps later blood sugar problems get recognized. I compare women with and without that history, and ask whether the answer varies by race and ethnicity.</p>
+        <dl class="facts">
+          <div><dt>Data</dt><dd>NHANES, 2011–March 2020</dd></div>
+          <div><dt>Who</dt><dd>3,787 women with at least one live birth and an elevated HbA1c</dd></div>
+          <div><dt>Methods</dt><dd>Survey-weighted regression, prevalence ratios, and sensitivity analyses</dd></div>
+        </dl>
+        <p class="foot">Began in my doctoral coursework.</p>
+      </article>
     </div>
   </section>
 
-  <section id="presentations">
-    <span class="label">Research outputs</span>
-    <h2>Publications and presentations</h2>
-    <p class="sub">Manuscripts under review</p>
+  <section id="teaching" class="overview">
+    <h2>Teaching</h2>
+    <p>I love teaching data analysis and SAS programming, but my goal is not only to teach code. With the help of AI, almost anyone can write code now. Understanding the reasoning behind an analysis matters more than ever.</p>
+    <p>When I work with students, I encourage them to ask three questions:</p>
+    <ol class="asks">
+      <li><b>Why this study design?</b><span>What can it tell us, and what are its limits?</span></li>
+      <li><b>What does each step do?</b><span>How does it change the data?</span></li>
+      <li><b>Why are we doing it?</b><span>How does each choice help answer the research question?</span></li>
+    </ol>
+    <p>As the teaching assistant for EPI 514, a graduate course in health data management and statistical computing using SAS, I have led a class session, graded coursework, and worked closely with students who felt lost. The most rewarding part is seeing them move from uncertainty to understanding.</p>
+  </section>
+
+  <section id="papers">
+    <h2>Publications and Presentations</h2>
+    <p class="sub">Submitted manuscripts</p>
     <div class="rows" style="margin-bottom:28px">
       <div class="row">
         <div class="when">2026</div>
-        <div><p class="cite" style="color:var(--fg)"><b>Jahan JT</b>, Afrose S. Hidden overweight and adverse birth outcomes among Asian mothers in the United States, 2016–2023: a population-based reclassification study. <i>Paediatric and Perinatal Epidemiology</i>. Submitted.</p></div>
+        <div><p class="cite" style="color:var(--fg)"><b>Tasnim Jahan J</b>, Afrose S. Does a prepregnancy body mass index cut-off of 23 kg/m² identify Asian mothers at higher risk of adverse pregnancy and birth outcomes? A cross-sectional study of absolute risk and classification performance in US births, 2016–2023. Submitted.</p></div>
+      </div>
+    </div>
+    <p class="sub">Preprints</p>
+    <div class="rows" style="margin-bottom:28px">
+      <div class="row">
+        <div class="when">2026</div>
+        <div><p class="cite" style="color:var(--fg)"><b>Tasnim Jahan J</b>, Afrose S. Hidden overweight and adverse birth outcomes among Asian mothers in the United States, 2016–2023: a population-based repeated cross-sectional study. medRxiv [Preprint]. <a href="https://doi.org/10.64898/2026.11.04.26367328" target="_blank" rel="noopener">doi:10.64898/2026.11.04.26367328</a></p></div>
       </div>
     </div>
     <p class="sub">Manuscripts in preparation</p>
     <div class="rows" style="margin-bottom:28px">
       <div class="row">
         <div class="when">Sole author</div>
-        <div><p class="cite" style="color:var(--fg)">Rising prevalence and persistently low systems-of-care attainment among children and youth with special health care needs in New York State, 2016–2024.</p></div>
-      </div>
-      <div class="row">
-        <div class="when">Co-author</div>
-        <div><p class="cite" style="color:var(--fg)">Who counts as a non-drinker? Reference-group construction and the alcohol and cardiovascular-kidney-metabolic gradient. Target journal: <i>Addiction</i>.</p></div>
+        <div><p class="cite" style="color:var(--fg)">Trends in flourishing among US children and youth with special health care needs, 2018–2025: the role of case mix and ascertainment.</p></div>
       </div>
     </div>
-    <p class="sub">Conference presentations, accepted</p>
+    <p class="sub">Upcoming presentation</p>
     <div class="poster">
-      <span class="when">Thu, Nov 5, 2026 · 11:30 AM–12:00 PM</span>
-      <h3>Hidden overweight and adverse birth outcomes among Asian mothers, United States, 2016–2023</h3>
-      <p style="margin:0">Poster, Northeast Epidemiology Conference, Albany Capital Center, Albany, NY</p>
+      <span class="when">Mar 31–Apr 3, 2027</span>
+      <h3>Hidden overweight and adverse birth outcomes among Asian mothers in the United States, 2016–2023: a population-based reclassification study</h3>
+      <p style="margin:0">Poster accepted, Population Association of America Annual Meeting, Seattle, WA</p>
     </div>
-    <p class="sub" style="margin-top:28px">Submitted for consideration</p>
+    <p class="sub" style="margin-top:28px">Past presentations</p>
     <div class="rows">
       <div class="row">
-        <div class="when">2027</div>
-        <div><h3>Hidden overweight and adverse birth outcomes among Asian mothers, United States, 2016–2023</h3><p>Population Association of America Annual Meeting, 2027 (abstract submitted)</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="methods">
-    <span class="label">Toolkit</span>
-    <h2>Methods and data</h2>
-    <div class="toolkit">
-      <div><h3>Statistical software</h3><div class="tags"><span class="tag">SAS 9.4</span><span class="tag">R</span><span class="tag">ggplot2</span><span class="tag">ggdag</span></div></div>
-      <div><h3>Epidemiologic methods</h3><div class="tags"><span class="tag">Modified Poisson</span><span class="tag">Interaction testing</span><span class="tag">Multiple imputation</span><span class="tag">E-values</span><span class="tag">Meta-analysis</span></div></div>
-      <div><h3>Data sources</h3><div class="tags"><span class="tag">NVSS Natality</span><span class="tag">NHANES</span><span class="tag">NSCH</span><span class="tag">MWCCS</span><span class="tag">YRBS</span><span class="tag">Title V TVIS</span></div></div>
-    </div>
-  </section>
-
-  <section id="education">
-    <span class="label">Education</span>
-    <h2>Degrees</h2>
-    <div class="rows">
-      <div class="row">
-        <div class="when">Expected 2030</div>
-        <div><h3>PhD, Epidemiology</h3><p>University at Albany, State University of New York</p></div>
-      </div>
-      <div class="row">
-        <div class="when">May 2026</div>
-        <div><h3>MPH, Epidemiology · GPA 3.83</h3><p>University at Albany, State University of New York. Graduate Certificate in Maternal and Child Health.</p></div>
-      </div>
-      <div class="row">
-        <div class="when">Oct 2023</div>
-        <div><h3>MBBS (Bachelor of Medicine, Bachelor of Surgery)</h3><p>Holy Family Red Crescent Medical College, University of Dhaka, Bangladesh. Evaluated by WES as equivalent to a U.S. Doctor of Medicine degree.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="credentials">
-    <span class="label">Credentials</span>
-    <h2>Registration and memberships</h2>
-    <div class="rows">
-      <div class="row">
-        <div class="when">Registration</div>
-        <div><h3>Registered physician, Bangladesh Medical and Dental Council (BMDC), Bangladesh</h3></div>
-      </div>
-      <div class="row">
-        <div class="when">Membership</div>
-        <div><h3>Member, American Public Health Association (APHA)</h3></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="honors">
-    <span class="label">Honors</span>
-    <h2>Awards and recognition</h2>
-    <div class="rows">
-      <div class="row">
-        <div class="when">2026</div>
-        <div><h3>Funded PhD Teaching Assistantship</h3><p>Department of Epidemiology and Biostatistics, University at Albany</p></div>
-      </div>
-      <div class="row">
-        <div class="when">2025</div>
-        <div><h3>PHLOT Fellowship</h3><p>University at Albany and New York State Department of Health</p></div>
-      </div>
-      <div class="row">
-        <div class="when">2025</div>
-        <div><h3>Dean's Merit Scholarship</h3><p>University at Albany</p></div>
+        <div class="when">Nov 5, 2026</div>
+        <div><h3>Hidden overweight and adverse birth outcomes among Asian mothers, United States, 2016–2023</h3><p>Poster, Northeast Epidemiology Conference, Albany, NY</p></div>
       </div>
     </div>
   </section>
 
   <section id="contact">
-    <span class="label">Contact</span>
-    <h2>Get in touch</h2>
-    <p style="margin:0 0 16px;max-width:60ch">I welcome conversations about perinatal and chronic disease epidemiology, collaborations, and data questions.</p>
-    <address style="font-style:normal;margin:0 0 18px;line-height:1.55">Department of Epidemiology and Biostatistics<br>College of Integrated Health Sciences, University at Albany<br>240 E Pine Bush, 1400 Washington Ave<br>Albany, NY 12222</address>
+    <h2>Contact</h2>
+    <p style="margin:0 0 16px;max-width:60ch">I welcome questions about my research and ideas for collaboration.</p>
+    <address style="font-style:normal;margin:0 0 18px">1400 Washington Ave, Pine Bush 240E<br>Albany, NY 12222</address>
     <div class="contact">
       <span class="email" id="email">jtasnimjahan@albany.edu</span>
       <button class="copy" id="copy-email" type="button">Copy email</button>
@@ -399,6 +305,7 @@ footer{padding-block:28px 40px;border-top:1px solid var(--line);font-family:var(
     <div class="links">
       <a href="https://www.linkedin.com/in/jabin-tasnim-jahan-mph-a1465b325" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://orcid.org/0009-0009-9831-2830" target="_blank" rel="noopener">ORCID</a>
+      <a href="https://github.com/jtasnimjahan" target="_blank" rel="noopener">GitHub</a>
       <a href="https://sites.google.com/view/jabintasnimjahanseportfolio" target="_blank" rel="noopener">ePortfolio</a>
     </div>
   </section>
